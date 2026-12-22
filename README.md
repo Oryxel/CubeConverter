@@ -1,4 +1,9 @@
 # CubeConverter
+
+> [!NOTE]
+> Active development continues at [AlexProgrammerDE/CubeConverter](https://github.com/AlexProgrammerDE/CubeConverter).
+> See the [dependency instructions](https://github.com/AlexProgrammerDE/CubeConverter#dependencies) for the current Gradle setup.
+
 A library for reading and converting minecraft model for Java/Bedrock edition.
 
 ### Basic example
